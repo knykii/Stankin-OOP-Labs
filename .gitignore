@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+# Бинарные файлы
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.lib
+
+# Временные файлы
+*.user
+*.suo
+*.log
+~$*
